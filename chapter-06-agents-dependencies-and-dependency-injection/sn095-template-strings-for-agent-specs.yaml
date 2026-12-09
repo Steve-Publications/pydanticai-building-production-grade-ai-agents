@@ -1,0 +1,10 @@
+# Chapter 6: Agents, Dependencies and Dependency Injection
+# Section: Template Strings for Agent Specs
+# Language: yaml  |  source.md line 2261
+# agent.yaml
+model: anthropic:claude-opus-5-5
+instructions: "You are helping {{user_name}} with {{task_type}} research."
+capabilities:
+  - WebSearch
+  - Thinking:
+      effort: high

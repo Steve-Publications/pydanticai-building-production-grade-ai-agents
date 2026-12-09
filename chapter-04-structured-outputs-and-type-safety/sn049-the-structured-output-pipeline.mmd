@@ -1,0 +1,18 @@
+# Chapter 4: Structured Outputs and Type Safety
+# Section: The Structured Output Pipeline
+# Language: mermaid  |  source.md line 1139
+flowchart TB
+    A["Pydantic model<br/>output_type=Person"] -->|"JSON Schema"| B{"Output mode"}
+    B -->|ToolOutput default| C["Register schema as<br/>final-result tool"]
+    B -->|NativeOutput| D["Provider native<br/>structured output"]
+    B -->|PromptedOutput| E["Embed schema in prompt"]
+    C --> F["Model response"]
+    D --> F
+    E --> F
+    F --> G{"Parses and<br/>validates?"}
+    G -->|"yes"| H["Run output validators<br/>@agent.output_validator"]
+    G -->|"no"| I["Send validation error<br/>back to model"]
+    I -->|"retry budget left"| F
+    I -->|"budget exhausted"| J["UnexpectedModelBehavior"]
+    H -->|"ModelRetry"| F
+    H -->|"ok"| K["result.output<br/>typed and validated"]

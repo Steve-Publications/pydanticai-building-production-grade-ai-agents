@@ -1,0 +1,28 @@
+# Chapter 5: Tool Calling and Agent Capabilities
+# Section: Automatic Parameter Extraction
+# Language: json  |  source.md line 1624
+{
+  "name": "search_products",
+  "description": "Search for products matching the given criteria.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "category": {
+        "type": "string",
+        "description": "Product category (e.g., 'electronics', 'clothing')"
+      },
+      "max_price": {
+        "anyOf": [{"type": "number"}, {"type": "null"}],
+        "default": null,
+        "description": "Maximum price filter, if any"
+      },
+      "in_stock": {
+        "type": "boolean",
+        "default": true,
+        "description": "Whether to include only in-stock items"
+      }
+    },
+    "required": ["category"],
+    "additionalProperties": false
+  }
+}

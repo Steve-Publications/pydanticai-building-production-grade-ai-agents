@@ -1,0 +1,12 @@
+# Chapter 7: Workflows and Multi-Agent Systems
+# Section: Orchestrator vs. Handoff Architectures
+# Language: mermaid  |  source.md line 2422
+flowchart TB
+    U["User"] --> O["Orchestrator agent"]
+    O --> R["Researcher"]
+    O --> An["Analyst"]
+    O --> W["Writer"]
+    R -->|"results"| O
+    An -->|"results"| O
+    W -->|"results"| O
+    O --> I["Integration"] --> F["Final response"]

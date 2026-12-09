@@ -1,0 +1,10 @@
+# Chapter 7: Workflows and Multi-Agent Systems
+# Section: Orchestrator vs. Handoff Architectures
+# Language: mermaid  |  source.md line 2438
+flowchart LR
+    U["User"] --> A["Agent A<br/>(triage)"]
+    A -->|"billing"| B["Agent B"]
+    A -->|"refund"| C["Agent C"]
+    B --> F["Final response"]
+    C --> F
+    A -->|"general"| F

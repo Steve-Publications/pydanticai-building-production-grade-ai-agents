@@ -1,0 +1,2310 @@
+{
+  "source": "source.md",
+  "count": 256,
+  "blocks": [
+    {
+      "n": 1,
+      "file": "chapter-02-foundations-of-pydanticai/sn001-getting-started-installation-and-setup.sh",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Getting Started: Installation and Setup",
+      "subsection": null,
+      "lang": "bash",
+      "lines": 1
+    },
+    {
+      "n": 2,
+      "file": "chapter-02-foundations-of-pydanticai/sn002-getting-started-installation-and-setup.sh",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Getting Started: Installation and Setup",
+      "subsection": null,
+      "lang": "bash",
+      "lines": 1
+    },
+    {
+      "n": 3,
+      "file": "chapter-02-foundations-of-pydanticai/sn003-getting-started-installation-and-setup.sh",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Getting Started: Installation and Setup",
+      "subsection": null,
+      "lang": "bash",
+      "lines": 1
+    },
+    {
+      "n": 4,
+      "file": "chapter-02-foundations-of-pydanticai/sn004-getting-started-installation-and-setup.sh",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Getting Started: Installation and Setup",
+      "subsection": null,
+      "lang": "bash",
+      "lines": 1
+    },
+    {
+      "n": 5,
+      "file": "chapter-02-foundations-of-pydanticai/sn005-the-core-abstractions-models-messages-and-agents.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "The Core Abstractions: Models, Messages and Agents",
+      "subsection": null,
+      "lang": "python",
+      "lines": 12
+    },
+    {
+      "n": 6,
+      "file": "chapter-02-foundations-of-pydanticai/sn006-the-core-abstractions-models-messages-and-agents.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "The Core Abstractions: Models, Messages and Agents",
+      "subsection": null,
+      "lang": "python",
+      "lines": 7
+    },
+    {
+      "n": 7,
+      "file": "chapter-02-foundations-of-pydanticai/sn007-your-first-agent-a-complete-walkthrough.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Your First Agent: A Complete Walkthrough",
+      "subsection": null,
+      "lang": "python",
+      "lines": 22
+    },
+    {
+      "n": 8,
+      "file": "chapter-02-foundations-of-pydanticai/sn008-your-first-agent-a-complete-walkthrough.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Your First Agent: A Complete Walkthrough",
+      "subsection": null,
+      "lang": "python",
+      "lines": 11
+    },
+    {
+      "n": 9,
+      "file": "chapter-02-foundations-of-pydanticai/sn009-your-first-agent-a-complete-walkthrough.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Your First Agent: A Complete Walkthrough",
+      "subsection": null,
+      "lang": "python",
+      "lines": 14
+    },
+    {
+      "n": 10,
+      "file": "chapter-02-foundations-of-pydanticai/sn010-adding-structure-instructions-and-system-prompts.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Adding Structure: Instructions and System Prompts",
+      "subsection": null,
+      "lang": "python",
+      "lines": 8
+    },
+    {
+      "n": 11,
+      "file": "chapter-02-foundations-of-pydanticai/sn011-adding-structure-instructions-and-system-prompts.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Adding Structure: Instructions and System Prompts",
+      "subsection": null,
+      "lang": "python",
+      "lines": 10
+    },
+    {
+      "n": 12,
+      "file": "chapter-02-foundations-of-pydanticai/sn012-adding-structure-instructions-and-system-prompts.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Adding Structure: Instructions and System Prompts",
+      "subsection": null,
+      "lang": "python",
+      "lines": 13
+    },
+    {
+      "n": 13,
+      "file": "chapter-02-foundations-of-pydanticai/sn013-configuration-and-environment-variables.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Configuration and Environment Variables",
+      "subsection": null,
+      "lang": "python",
+      "lines": 11
+    },
+    {
+      "n": 14,
+      "file": "chapter-02-foundations-of-pydanticai/sn014-configuration-and-environment-variables.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Configuration and Environment Variables",
+      "subsection": null,
+      "lang": "python",
+      "lines": 7
+    },
+    {
+      "n": 15,
+      "file": "chapter-02-foundations-of-pydanticai/sn015-configuration-and-environment-variables.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Configuration and Environment Variables",
+      "subsection": null,
+      "lang": "python",
+      "lines": 15
+    },
+    {
+      "n": 16,
+      "file": "chapter-02-foundations-of-pydanticai/sn016-configuration-and-environment-variables.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Configuration and Environment Variables",
+      "subsection": null,
+      "lang": "python",
+      "lines": 16
+    },
+    {
+      "n": 17,
+      "file": "chapter-02-foundations-of-pydanticai/sn017-understanding-the-pydantic-connection.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Understanding the Pydantic Connection",
+      "subsection": null,
+      "lang": "python",
+      "lines": 13
+    },
+    {
+      "n": 18,
+      "file": "chapter-02-foundations-of-pydanticai/sn018-built-in-capabilities.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Built-in Capabilities",
+      "subsection": null,
+      "lang": "python",
+      "lines": 10
+    },
+    {
+      "n": 19,
+      "file": "chapter-02-foundations-of-pydanticai/sn019-built-in-capabilities.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Built-in Capabilities",
+      "subsection": null,
+      "lang": "python",
+      "lines": 9
+    },
+    {
+      "n": 20,
+      "file": "chapter-02-foundations-of-pydanticai/sn020-built-in-capabilities.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Built-in Capabilities",
+      "subsection": null,
+      "lang": "python",
+      "lines": 9
+    },
+    {
+      "n": 21,
+      "file": "chapter-02-foundations-of-pydanticai/sn021-built-in-capabilities.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Built-in Capabilities",
+      "subsection": null,
+      "lang": "python",
+      "lines": 14
+    },
+    {
+      "n": 22,
+      "file": "chapter-02-foundations-of-pydanticai/sn022-native-tools-via-capabilities.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Native Tools via Capabilities",
+      "subsection": null,
+      "lang": "python",
+      "lines": 13
+    },
+    {
+      "n": 23,
+      "file": "chapter-02-foundations-of-pydanticai/sn023-custom-capabilities.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Custom Capabilities",
+      "subsection": null,
+      "lang": "python",
+      "lines": 20
+    },
+    {
+      "n": 24,
+      "file": "chapter-02-foundations-of-pydanticai/sn024-http-client-lifecycle-and-resource-management.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "HTTP Client Lifecycle and Resource Management",
+      "subsection": null,
+      "lang": "python",
+      "lines": 24
+    },
+    {
+      "n": 25,
+      "file": "chapter-02-foundations-of-pydanticai/sn025-http-client-lifecycle-and-resource-management.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "HTTP Client Lifecycle and Resource Management",
+      "subsection": null,
+      "lang": "python",
+      "lines": 11
+    },
+    {
+      "n": 26,
+      "file": "chapter-02-foundations-of-pydanticai/sn026-concurrency-and-rate-limiting.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Concurrency and Rate Limiting",
+      "subsection": null,
+      "lang": "python",
+      "lines": 9
+    },
+    {
+      "n": 27,
+      "file": "chapter-02-foundations-of-pydanticai/sn027-fallback-models-for-resilience.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Fallback Models for Resilience",
+      "subsection": null,
+      "lang": "python",
+      "lines": 10
+    },
+    {
+      "n": 28,
+      "file": "chapter-02-foundations-of-pydanticai/sn028-fallback-models-for-resilience.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Fallback Models for Resilience",
+      "subsection": null,
+      "lang": "python",
+      "lines": 7
+    },
+    {
+      "n": 29,
+      "file": "chapter-02-foundations-of-pydanticai/sn029-fallback-models-for-resilience.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Fallback Models for Resilience",
+      "subsection": null,
+      "lang": "python",
+      "lines": 10
+    },
+    {
+      "n": 30,
+      "file": "chapter-02-foundations-of-pydanticai/sn030-fallback-models-for-resilience.py",
+      "chapter": "Chapter 2: Foundations of PydanticAI",
+      "section": "Fallback Models for Resilience",
+      "subsection": null,
+      "lang": "python",
+      "lines": 10
+    },
+    {
+      "n": 31,
+      "file": "chapter-03-models-prompts-and-messages/sn031-supported-llm-providers-and-model-selection.py",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "Supported LLM Providers and Model Selection",
+      "subsection": null,
+      "lang": "python",
+      "lines": 9
+    },
+    {
+      "n": 32,
+      "file": "chapter-03-models-prompts-and-messages/sn032-the-message-protocol-system-user-and-assistant-messages.py",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "The Message Protocol: System, User and Assistant Messages",
+      "subsection": null,
+      "lang": "python",
+      "lines": 3
+    },
+    {
+      "n": 33,
+      "file": "chapter-03-models-prompts-and-messages/sn033-the-message-protocol-system-user-and-assistant-messages.py",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "The Message Protocol: System, User and Assistant Messages",
+      "subsection": null,
+      "lang": "python",
+      "lines": 3
+    },
+    {
+      "n": 34,
+      "file": "chapter-03-models-prompts-and-messages/sn034-the-message-protocol-system-user-and-assistant-messages.py",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "The Message Protocol: System, User and Assistant Messages",
+      "subsection": null,
+      "lang": "python",
+      "lines": 14
+    },
+    {
+      "n": 35,
+      "file": "chapter-03-models-prompts-and-messages/sn035-the-message-protocol-system-user-and-assistant-messages.mmd",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "The Message Protocol: System, User and Assistant Messages",
+      "subsection": null,
+      "lang": "mermaid",
+      "lines": 21
+    },
+    {
+      "n": 36,
+      "file": "chapter-03-models-prompts-and-messages/sn036-the-message-protocol-system-user-and-assistant-messages.py",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "The Message Protocol: System, User and Assistant Messages",
+      "subsection": null,
+      "lang": "python",
+      "lines": 17
+    },
+    {
+      "n": 37,
+      "file": "chapter-03-models-prompts-and-messages/sn037-the-message-protocol-system-user-and-assistant-messages.py",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "The Message Protocol: System, User and Assistant Messages",
+      "subsection": null,
+      "lang": "python",
+      "lines": 16
+    },
+    {
+      "n": 38,
+      "file": "chapter-03-models-prompts-and-messages/sn038-prompt-engineering-within-pydanticai.py",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "Prompt Engineering Within PydanticAI",
+      "subsection": null,
+      "lang": "python",
+      "lines": 15
+    },
+    {
+      "n": 39,
+      "file": "chapter-03-models-prompts-and-messages/sn039-prompt-engineering-within-pydanticai.py",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "Prompt Engineering Within PydanticAI",
+      "subsection": null,
+      "lang": "python",
+      "lines": 21
+    },
+    {
+      "n": 40,
+      "file": "chapter-03-models-prompts-and-messages/sn040-temperature-top-p-and-other-hyperparameters.py",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "Temperature, Top-P and Other Hyperparameters",
+      "subsection": null,
+      "lang": "python",
+      "lines": 7
+    },
+    {
+      "n": 41,
+      "file": "chapter-03-models-prompts-and-messages/sn041-temperature-top-p-and-other-hyperparameters.py",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "Temperature, Top-P and Other Hyperparameters",
+      "subsection": null,
+      "lang": "python",
+      "lines": 9
+    },
+    {
+      "n": 42,
+      "file": "chapter-03-models-prompts-and-messages/sn042-temperature-top-p-and-other-hyperparameters.py",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "Temperature, Top-P and Other Hyperparameters",
+      "subsection": null,
+      "lang": "python",
+      "lines": 4
+    },
+    {
+      "n": 43,
+      "file": "chapter-03-models-prompts-and-messages/sn043-streaming-responses-and-real-time-output.py",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "Streaming Responses and Real-Time Output",
+      "subsection": null,
+      "lang": "python",
+      "lines": 12
+    },
+    {
+      "n": 44,
+      "file": "chapter-03-models-prompts-and-messages/sn044-streaming-responses-and-real-time-output.py",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "Streaming Responses and Real-Time Output",
+      "subsection": null,
+      "lang": "python",
+      "lines": 23
+    },
+    {
+      "n": 45,
+      "file": "chapter-03-models-prompts-and-messages/sn045-streaming-responses-and-real-time-output.py",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "Streaming Responses and Real-Time Output",
+      "subsection": null,
+      "lang": "python",
+      "lines": 17
+    },
+    {
+      "n": 46,
+      "file": "chapter-03-models-prompts-and-messages/sn046-streaming-responses-and-real-time-output.py",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "Streaming Responses and Real-Time Output",
+      "subsection": null,
+      "lang": "python",
+      "lines": 7
+    },
+    {
+      "n": 47,
+      "file": "chapter-03-models-prompts-and-messages/sn047-usage-limits-and-cost-control.py",
+      "chapter": "Chapter 3: Models, Prompts and Messages",
+      "section": "Usage Limits and Cost Control",
+      "subsection": null,
+      "lang": "python",
+      "lines": 17
+    },
+    {
+      "n": 48,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn048-pydantic-models-as-response-schemas.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "Pydantic Models as Response Schemas",
+      "subsection": null,
+      "lang": "python",
+      "lines": 17
+    },
+    {
+      "n": 49,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn049-the-structured-output-pipeline.mmd",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "The Structured Output Pipeline",
+      "subsection": null,
+      "lang": "mermaid",
+      "lines": 15
+    },
+    {
+      "n": 50,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn050-validation-and-error-handling.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "Validation and Error Handling",
+      "subsection": null,
+      "lang": "python",
+      "lines": 4
+    },
+    {
+      "n": 51,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn051-validation-and-error-handling.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "Validation and Error Handling",
+      "subsection": null,
+      "lang": "python",
+      "lines": 7
+    },
+    {
+      "n": 52,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn052-validation-and-error-handling.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "Validation and Error Handling",
+      "subsection": null,
+      "lang": "python",
+      "lines": 17
+    },
+    {
+      "n": 53,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn053-validation-and-error-handling.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "Validation and Error Handling",
+      "subsection": null,
+      "lang": "python",
+      "lines": 9
+    },
+    {
+      "n": 54,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn054-validation-and-error-handling.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "Validation and Error Handling",
+      "subsection": null,
+      "lang": "python",
+      "lines": 7
+    },
+    {
+      "n": 55,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn055-validation-and-error-handling.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "Validation and Error Handling",
+      "subsection": null,
+      "lang": "python",
+      "lines": 7
+    },
+    {
+      "n": 56,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn056-complex-nested-types-and-enums.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "Complex Nested Types and Enums",
+      "subsection": null,
+      "lang": "python",
+      "lines": 33
+    },
+    {
+      "n": 57,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn057-complex-nested-types-and-enums.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "Complex Nested Types and Enums",
+      "subsection": null,
+      "lang": "python",
+      "lines": 20
+    },
+    {
+      "n": 58,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn058-complex-nested-types-and-enums.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "Complex Nested Types and Enums",
+      "subsection": null,
+      "lang": "python",
+      "lines": 20
+    },
+    {
+      "n": 59,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn059-nativeoutput-leveraging-provider-side-structured-outputs.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "NativeOutput: Leveraging Provider-Side Structured Outputs",
+      "subsection": null,
+      "lang": "python",
+      "lines": 15
+    },
+    {
+      "n": 60,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn060-nativeoutput-leveraging-provider-side-structured-outputs.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "NativeOutput: Leveraging Provider-Side Structured Outputs",
+      "subsection": null,
+      "lang": "python",
+      "lines": 22
+    },
+    {
+      "n": 61,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn061-the-full-output-mode-menu.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "The Full Output-Mode Menu",
+      "subsection": null,
+      "lang": "python",
+      "lines": 12
+    },
+    {
+      "n": 62,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn062-fallback-strategies-and-best-practices.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "Fallback Strategies and Best Practices",
+      "subsection": null,
+      "lang": "python",
+      "lines": 8
+    },
+    {
+      "n": 63,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn063-fallback-strategies-and-best-practices.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "Fallback Strategies and Best Practices",
+      "subsection": null,
+      "lang": "python",
+      "lines": 16
+    },
+    {
+      "n": 64,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn064-fallback-strategies-and-best-practices.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "Fallback Strategies and Best Practices",
+      "subsection": null,
+      "lang": "python",
+      "lines": 7
+    },
+    {
+      "n": 65,
+      "file": "chapter-04-structured-outputs-and-type-safety/sn065-fallback-strategies-and-best-practices.py",
+      "chapter": "Chapter 4: Structured Outputs and Type Safety",
+      "section": "Fallback Strategies and Best Practices",
+      "subsection": null,
+      "lang": "python",
+      "lines": 18
+    },
+    {
+      "n": 66,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn066-defining-tools-with-type-safety.py",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Defining Tools with Type Safety",
+      "subsection": null,
+      "lang": "python",
+      "lines": 18
+    },
+    {
+      "n": 67,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn067-defining-tools-with-type-safety.py",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Defining Tools with Type Safety",
+      "subsection": null,
+      "lang": "python",
+      "lines": 11
+    },
+    {
+      "n": 68,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn068-automatic-parameter-extraction.py",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Automatic Parameter Extraction",
+      "subsection": null,
+      "lang": "python",
+      "lines": 13
+    },
+    {
+      "n": 69,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn069-automatic-parameter-extraction.json",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Automatic Parameter Extraction",
+      "subsection": null,
+      "lang": "json",
+      "lines": 25
+    },
+    {
+      "n": 70,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn070-automatic-parameter-extraction.py",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Automatic Parameter Extraction",
+      "subsection": null,
+      "lang": "python",
+      "lines": 9
+    },
+    {
+      "n": 71,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn071-error-handling-in-tool-execution.py",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Error Handling in Tool Execution",
+      "subsection": null,
+      "lang": "python",
+      "lines": 11
+    },
+    {
+      "n": 72,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn072-error-handling-in-tool-execution.py",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Error Handling in Tool Execution",
+      "subsection": null,
+      "lang": "python",
+      "lines": 11
+    },
+    {
+      "n": 73,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn073-error-handling-in-tool-execution.py",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Error Handling in Tool Execution",
+      "subsection": null,
+      "lang": "python",
+      "lines": 5
+    },
+    {
+      "n": 74,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn074-real-world-tool-design-patterns.py",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Real-World Tool Design Patterns",
+      "subsection": null,
+      "lang": "python",
+      "lines": 39
+    },
+    {
+      "n": 75,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn075-real-world-tool-design-patterns.py",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Real-World Tool Design Patterns",
+      "subsection": null,
+      "lang": "python",
+      "lines": 12
+    },
+    {
+      "n": 76,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn076-real-world-tool-design-patterns.py",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Real-World Tool Design Patterns",
+      "subsection": null,
+      "lang": "python",
+      "lines": 5
+    },
+    {
+      "n": 77,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn077-real-world-tool-design-patterns.py",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Real-World Tool Design Patterns",
+      "subsection": null,
+      "lang": "python",
+      "lines": 8
+    },
+    {
+      "n": 78,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn078-real-world-tool-design-patterns.py",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Real-World Tool Design Patterns",
+      "subsection": null,
+      "lang": "python",
+      "lines": 14
+    },
+    {
+      "n": 79,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn079-toolsets-and-mcp-integration.py",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Toolsets and MCP Integration",
+      "subsection": null,
+      "lang": "python",
+      "lines": 14
+    },
+    {
+      "n": 80,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn080-toolsets-and-mcp-integration.py",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Toolsets and MCP Integration",
+      "subsection": null,
+      "lang": "python",
+      "lines": 20
+    },
+    {
+      "n": 81,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn081-progressive-disclosure-deferred-tools-and-tool-search.py",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Progressive Disclosure: Deferred Tools and Tool Search",
+      "subsection": null,
+      "lang": "python",
+      "lines": 17
+    },
+    {
+      "n": 82,
+      "file": "chapter-05-tool-calling-and-agent-capabilities/sn082-tool-return-schemas.py",
+      "chapter": "Chapter 5: Tool Calling and Agent Capabilities",
+      "section": "Tool Return Schemas",
+      "subsection": null,
+      "lang": "python",
+      "lines": 7
+    },
+    {
+      "n": 83,
+      "file": "chapter-06-agents-dependencies-and-dependency-injection/sn083-the-agent-model-lifecycle-and-state.py",
+      "chapter": "Chapter 6: Agents, Dependencies and Dependency Injection",
+      "section": "The Agent Model: Lifecycle and State",
+      "subsection": null,
+      "lang": "python",
+      "lines": 14
+    },
+    {
+      "n": 84,
+      "file": "chapter-06-agents-dependencies-and-dependency-injection/sn084-the-agent-model-lifecycle-and-state.py",
+      "chapter": "Chapter 6: Agents, Dependencies and Dependency Injection",
+      "section": "The Agent Model: Lifecycle and State",
+      "subsection": null,
+      "lang": "python",
+      "lines": 7
+    },
+    {
+      "n": 85,
+      "file": "chapter-06-agents-dependencies-and-dependency-injection/sn085-the-agent-model-lifecycle-and-state.py",
+      "chapter": "Chapter 6: Agents, Dependencies and Dependency Injection",
+      "section": "The Agent Model: Lifecycle and State",
+      "subsection": null,
+      "lang": "python",
+      "lines": 12
+    },
+    {
+      "n": 86,
+      "file": "chapter-06-agents-dependencies-and-dependency-injection/sn086-dependency-injection-fundamentals.py",
+      "chapter": "Chapter 6: Agents, Dependencies and Dependency Injection",
+      "section": "Dependency Injection Fundamentals",
+      "subsection": null,
+      "lang": "python",
+      "lines": 43
+    },
+    {
+      "n": 87,
+      "file": "chapter-06-agents-dependencies-and-dependency-injection/sn087-custom-dependency-providers.py",
+      "chapter": "Chapter 6: Agents, Dependencies and Dependency Injection",
+      "section": "Custom Dependency Providers",
+      "subsection": null,
+      "lang": "python",
+      "lines": 32
+    },
+    {
+      "n": 88,
+      "file": "chapter-06-agents-dependencies-and-dependency-injection/sn088-custom-dependency-providers.py",
+      "chapter": "Chapter 6: Agents, Dependencies and Dependency Injection",
+      "section": "Custom Dependency Providers",
+      "subsection": null,
+      "lang": "python",
+      "lines": 13
+    },
+    {
+      "n": 89,
+      "file": "chapter-06-agents-dependencies-and-dependency-injection/sn089-shared-dependencies-across-agents.py",
+      "chapter": "Chapter 6: Agents, Dependencies and Dependency Injection",
+      "section": "Shared Dependencies Across Agents",
+      "subsection": null,
+      "lang": "python",
+      "lines": 11
+    },
+    {
+      "n": 90,
+      "file": "chapter-06-agents-dependencies-and-dependency-injection/sn090-architectural-patterns-for-complex-applications.py",
+      "chapter": "Chapter 6: Agents, Dependencies and Dependency Injection",
+      "section": "Architectural Patterns for Complex Applications",
+      "subsection": null,
+      "lang": "python",
+      "lines": 13
+    },
+    {
+      "n": 91,
+      "file": "chapter-06-agents-dependencies-and-dependency-injection/sn091-architectural-patterns-for-complex-applications.py",
+      "chapter": "Chapter 6: Agents, Dependencies and Dependency Injection",
+      "section": "Architectural Patterns for Complex Applications",
+      "subsection": null,
+      "lang": "python",
+      "lines": 17
+    },
+    {
+      "n": 92,
+      "file": "chapter-06-agents-dependencies-and-dependency-injection/sn092-architectural-patterns-for-complex-applications.py",
+      "chapter": "Chapter 6: Agents, Dependencies and Dependency Injection",
+      "section": "Architectural Patterns for Complex Applications",
+      "subsection": null,
+      "lang": "python",
+      "lines": 35
+    },
+    {
+      "n": 93,
+      "file": "chapter-06-agents-dependencies-and-dependency-injection/sn093-dynamic-instructions-and-system-prompts.py",
+      "chapter": "Chapter 6: Agents, Dependencies and Dependency Injection",
+      "section": "Dynamic Instructions and System Prompts",
+      "subsection": null,
+      "lang": "python",
+      "lines": 6
+    },
+    {
+      "n": 94,
+      "file": "chapter-06-agents-dependencies-and-dependency-injection/sn094-dynamic-instructions-and-system-prompts.py",
+      "chapter": "Chapter 6: Agents, Dependencies and Dependency Injection",
+      "section": "Dynamic Instructions and System Prompts",
+      "subsection": null,
+      "lang": "python",
+      "lines": 5
+    },
+    {
+      "n": 95,
+      "file": "chapter-06-agents-dependencies-and-dependency-injection/sn095-template-strings-for-agent-specs.yaml",
+      "chapter": "Chapter 6: Agents, Dependencies and Dependency Injection",
+      "section": "Template Strings for Agent Specs",
+      "subsection": null,
+      "lang": "yaml",
+      "lines": 7
+    },
+    {
+      "n": 96,
+      "file": "chapter-06-agents-dependencies-and-dependency-injection/sn096-template-strings-for-agent-specs.py",
+      "chapter": "Chapter 6: Agents, Dependencies and Dependency Injection",
+      "section": "Template Strings for Agent Specs",
+      "subsection": null,
+      "lang": "python",
+      "lines": 11
+    },
+    {
+      "n": 97,
+      "file": "chapter-06-agents-dependencies-and-dependency-injection/sn097-validation-context.py",
+      "chapter": "Chapter 6: Agents, Dependencies and Dependency Injection",
+      "section": "Validation Context",
+      "subsection": null,
+      "lang": "python",
+      "lines": 15
+    },
+    {
+      "n": 98,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn098-sequential-agent-workflows.py",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "Sequential Agent Workflows",
+      "subsection": null,
+      "lang": "python",
+      "lines": 11
+    },
+    {
+      "n": 99,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn099-parallel-execution-patterns.py",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "Parallel Execution Patterns",
+      "subsection": null,
+      "lang": "python",
+      "lines": 16
+    },
+    {
+      "n": 100,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn100-multi-agent-communication-and-coordination.py",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "Multi-Agent Communication and Coordination",
+      "subsection": null,
+      "lang": "python",
+      "lines": 23
+    },
+    {
+      "n": 101,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn101-orchestrator-vs-handoff-architectures.mmd",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "Orchestrator vs. Handoff Architectures",
+      "subsection": null,
+      "lang": "mermaid",
+      "lines": 9
+    },
+    {
+      "n": 102,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn102-orchestrator-vs-handoff-architectures.mmd",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "Orchestrator vs. Handoff Architectures",
+      "subsection": null,
+      "lang": "mermaid",
+      "lines": 7
+    },
+    {
+      "n": 103,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn103-orchestrator-vs-handoff-architectures.py",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "Orchestrator vs. Handoff Architectures",
+      "subsection": null,
+      "lang": "python",
+      "lines": 25
+    },
+    {
+      "n": 104,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn104-state-management-across-agents.py",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "State Management Across Agents",
+      "subsection": null,
+      "lang": "python",
+      "lines": 21
+    },
+    {
+      "n": 105,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn105-state-management-across-agents.py",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "State Management Across Agents",
+      "subsection": null,
+      "lang": "python",
+      "lines": 21
+    },
+    {
+      "n": 106,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn106-graph-based-control-flow.py",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "Graph-Based Control Flow",
+      "subsection": null,
+      "lang": "python",
+      "lines": 76
+    },
+    {
+      "n": 107,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn107-graph-based-control-flow.py",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "Graph-Based Control Flow",
+      "subsection": null,
+      "lang": "python",
+      "lines": 28
+    },
+    {
+      "n": 108,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn108-step-by-step-walkthrough-durable-agent-with-dbos.sh",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "Step-by-Step Walkthrough: Durable Agent with DBOS",
+      "subsection": null,
+      "lang": "bash",
+      "lines": 1
+    },
+    {
+      "n": 109,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn109-step-by-step-walkthrough-durable-agent-with-dbos.yaml",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "Step-by-Step Walkthrough: Durable Agent with DBOS",
+      "subsection": null,
+      "lang": "yaml",
+      "lines": 8
+    },
+    {
+      "n": 110,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn110-step-by-step-walkthrough-durable-agent-with-dbos.py",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "Step-by-Step Walkthrough: Durable Agent with DBOS",
+      "subsection": null,
+      "lang": "python",
+      "lines": 17
+    },
+    {
+      "n": 111,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn111-step-by-step-walkthrough-durable-agent-with-dbos.py",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "Step-by-Step Walkthrough: Durable Agent with DBOS",
+      "subsection": null,
+      "lang": "python",
+      "lines": 12
+    },
+    {
+      "n": 112,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn112-step-by-step-walkthrough-durable-agent-with-dbos.py",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "Step-by-Step Walkthrough: Durable Agent with DBOS",
+      "subsection": null,
+      "lang": "python",
+      "lines": 22
+    },
+    {
+      "n": 113,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn113-step-by-step-walkthrough-durable-agent-with-dbos.py",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "Step-by-Step Walkthrough: Durable Agent with DBOS",
+      "subsection": null,
+      "lang": "python",
+      "lines": 12
+    },
+    {
+      "n": 114,
+      "file": "chapter-07-workflows-and-multi-agent-systems/sn114-step-by-step-walkthrough-durable-agent-with-dbos.py",
+      "chapter": "Chapter 7: Workflows and Multi-Agent Systems",
+      "section": "Step-by-Step Walkthrough: Durable Agent with DBOS",
+      "subsection": null,
+      "lang": "python",
+      "lines": 16
+    },
+    {
+      "n": 115,
+      "file": "chapter-08-testing-debugging-and-observability/sn115-testing-pydanticai-applications.py",
+      "chapter": "Chapter 8: Testing, Debugging and Observability",
+      "section": "Testing PydanticAI Applications",
+      "subsection": null,
+      "lang": "python",
+      "lines": 17
+    },
+    {
+      "n": 116,
+      "file": "chapter-08-testing-debugging-and-observability/sn116-testing-pydanticai-applications.py",
+      "chapter": "Chapter 8: Testing, Debugging and Observability",
+      "section": "Testing PydanticAI Applications",
+      "subsection": null,
+      "lang": "python",
+      "lines": 19
+    },
+    {
+      "n": 117,
+      "file": "chapter-08-testing-debugging-and-observability/sn117-testing-pydanticai-applications.py",
+      "chapter": "Chapter 8: Testing, Debugging and Observability",
+      "section": "Testing PydanticAI Applications",
+      "subsection": null,
+      "lang": "python",
+      "lines": 15
+    },
+    {
+      "n": 118,
+      "file": "chapter-08-testing-debugging-and-observability/sn118-testing-pydanticai-applications.py",
+      "chapter": "Chapter 8: Testing, Debugging and Observability",
+      "section": "Testing PydanticAI Applications",
+      "subsection": null,
+      "lang": "python",
+      "lines": 3
+    },
+    {
+      "n": 119,
+      "file": "chapter-08-testing-debugging-and-observability/sn119-mock-models-and-deterministic-testing.py",
+      "chapter": "Chapter 8: Testing, Debugging and Observability",
+      "section": "Mock Models and Deterministic Testing",
+      "subsection": null,
+      "lang": "python",
+      "lines": 19
+    },
+    {
+      "n": 120,
+      "file": "chapter-08-testing-debugging-and-observability/sn120-mock-models-and-deterministic-testing.py",
+      "chapter": "Chapter 8: Testing, Debugging and Observability",
+      "section": "Mock Models and Deterministic Testing",
+      "subsection": null,
+      "lang": "python",
+      "lines": 5
+    },
+    {
+      "n": 121,
+      "file": "chapter-08-testing-debugging-and-observability/sn121-logging-and-structured-observability.py",
+      "chapter": "Chapter 8: Testing, Debugging and Observability",
+      "section": "Logging and Structured Observability",
+      "subsection": null,
+      "lang": "python",
+      "lines": 3
+    },
+    {
+      "n": 122,
+      "file": "chapter-08-testing-debugging-and-observability/sn122-logging-and-structured-observability.py",
+      "chapter": "Chapter 8: Testing, Debugging and Observability",
+      "section": "Logging and Structured Observability",
+      "subsection": null,
+      "lang": "python",
+      "lines": 3
+    },
+    {
+      "n": 123,
+      "file": "chapter-08-testing-debugging-and-observability/sn123-tracing-and-distributed-debugging.py",
+      "chapter": "Chapter 8: Testing, Debugging and Observability",
+      "section": "Tracing and Distributed Debugging",
+      "subsection": null,
+      "lang": "python",
+      "lines": 8
+    },
+    {
+      "n": 124,
+      "file": "chapter-08-testing-debugging-and-observability/sn124-common-pitfalls-and-how-to-avoid-them.py",
+      "chapter": "Chapter 8: Testing, Debugging and Observability",
+      "section": "Common Pitfalls and How to Avoid Them",
+      "subsection": null,
+      "lang": "python",
+      "lines": 18
+    },
+    {
+      "n": 125,
+      "file": "chapter-08-testing-debugging-and-observability/sn125-common-pitfalls-and-how-to-avoid-them.py",
+      "chapter": "Chapter 8: Testing, Debugging and Observability",
+      "section": "Common Pitfalls and How to Avoid Them",
+      "subsection": null,
+      "lang": "python",
+      "lines": 10
+    },
+    {
+      "n": 126,
+      "file": "chapter-08-testing-debugging-and-observability/sn126-common-pitfalls-and-how-to-avoid-them.py",
+      "chapter": "Chapter 8: Testing, Debugging and Observability",
+      "section": "Common Pitfalls and How to Avoid Them",
+      "subsection": null,
+      "lang": "python",
+      "lines": 16
+    },
+    {
+      "n": 127,
+      "file": "chapter-09-performance-optimization-and-scaling/sn127-caching-strategies-for-llm-calls.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Caching Strategies for LLM Calls",
+      "subsection": null,
+      "lang": "python",
+      "lines": 16
+    },
+    {
+      "n": 128,
+      "file": "chapter-09-performance-optimization-and-scaling/sn128-caching-strategies-for-llm-calls.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Caching Strategies for LLM Calls",
+      "subsection": null,
+      "lang": "python",
+      "lines": 8
+    },
+    {
+      "n": 129,
+      "file": "chapter-09-performance-optimization-and-scaling/sn129-caching-strategies-for-llm-calls.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Caching Strategies for LLM Calls",
+      "subsection": null,
+      "lang": "python",
+      "lines": 19
+    },
+    {
+      "n": 130,
+      "file": "chapter-09-performance-optimization-and-scaling/sn130-batching-and-parallelism.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Batching and Parallelism",
+      "subsection": null,
+      "lang": "python",
+      "lines": 17
+    },
+    {
+      "n": 131,
+      "file": "chapter-09-performance-optimization-and-scaling/sn131-batching-and-parallelism.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Batching and Parallelism",
+      "subsection": null,
+      "lang": "python",
+      "lines": 19
+    },
+    {
+      "n": 132,
+      "file": "chapter-09-performance-optimization-and-scaling/sn132-batching-and-parallelism.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Batching and Parallelism",
+      "subsection": null,
+      "lang": "python",
+      "lines": 21
+    },
+    {
+      "n": 133,
+      "file": "chapter-09-performance-optimization-and-scaling/sn133-batching-and-parallelism.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Batching and Parallelism",
+      "subsection": null,
+      "lang": "python",
+      "lines": 13
+    },
+    {
+      "n": 134,
+      "file": "chapter-09-performance-optimization-and-scaling/sn134-rate-limiting-and-retry-logic.sh",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Rate Limiting and Retry Logic",
+      "subsection": null,
+      "lang": "bash",
+      "lines": 1
+    },
+    {
+      "n": 135,
+      "file": "chapter-09-performance-optimization-and-scaling/sn135-rate-limiting-and-retry-logic.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Rate Limiting and Retry Logic",
+      "subsection": null,
+      "lang": "python",
+      "lines": 10
+    },
+    {
+      "n": 136,
+      "file": "chapter-09-performance-optimization-and-scaling/sn136-rate-limiting-and-retry-logic.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Rate Limiting and Retry Logic",
+      "subsection": null,
+      "lang": "python",
+      "lines": 21
+    },
+    {
+      "n": 137,
+      "file": "chapter-09-performance-optimization-and-scaling/sn137-rate-limiting-and-retry-logic.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Rate Limiting and Retry Logic",
+      "subsection": null,
+      "lang": "python",
+      "lines": 8
+    },
+    {
+      "n": 138,
+      "file": "chapter-09-performance-optimization-and-scaling/sn138-cost-optimization-techniques.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Cost Optimization Techniques",
+      "subsection": null,
+      "lang": "python",
+      "lines": 7
+    },
+    {
+      "n": 139,
+      "file": "chapter-09-performance-optimization-and-scaling/sn139-cost-optimization-techniques.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Cost Optimization Techniques",
+      "subsection": null,
+      "lang": "python",
+      "lines": 11
+    },
+    {
+      "n": 140,
+      "file": "chapter-09-performance-optimization-and-scaling/sn140-cost-optimization-techniques.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Cost Optimization Techniques",
+      "subsection": null,
+      "lang": "python",
+      "lines": 7
+    },
+    {
+      "n": 141,
+      "file": "chapter-09-performance-optimization-and-scaling/sn141-cost-optimization-techniques.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Cost Optimization Techniques",
+      "subsection": null,
+      "lang": "python",
+      "lines": 18
+    },
+    {
+      "n": 142,
+      "file": "chapter-09-performance-optimization-and-scaling/sn142-cost-optimization-techniques.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Cost Optimization Techniques",
+      "subsection": null,
+      "lang": "python",
+      "lines": 7
+    },
+    {
+      "n": 143,
+      "file": "chapter-09-performance-optimization-and-scaling/sn143-scaling-patterns.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Scaling Patterns",
+      "subsection": null,
+      "lang": "python",
+      "lines": 26
+    },
+    {
+      "n": 144,
+      "file": "chapter-09-performance-optimization-and-scaling/sn144-scaling-patterns.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Scaling Patterns",
+      "subsection": null,
+      "lang": "python",
+      "lines": 17
+    },
+    {
+      "n": 145,
+      "file": "chapter-09-performance-optimization-and-scaling/sn145-scaling-patterns.py",
+      "chapter": "Chapter 9: Performance Optimization and Scaling",
+      "section": "Scaling Patterns",
+      "subsection": null,
+      "lang": "python",
+      "lines": 9
+    },
+    {
+      "n": 146,
+      "file": "chapter-10-security-safety-and-guardrails/sn146-input-validation-and-sanitization.py",
+      "chapter": "Chapter 10: Security, Safety and Guardrails",
+      "section": "Input Validation and Sanitization",
+      "subsection": null,
+      "lang": "python",
+      "lines": 10
+    },
+    {
+      "n": 147,
+      "file": "chapter-10-security-safety-and-guardrails/sn147-input-validation-and-sanitization.py",
+      "chapter": "Chapter 10: Security, Safety and Guardrails",
+      "section": "Input Validation and Sanitization",
+      "subsection": null,
+      "lang": "python",
+      "lines": 11
+    },
+    {
+      "n": 148,
+      "file": "chapter-10-security-safety-and-guardrails/sn148-input-validation-and-sanitization.py",
+      "chapter": "Chapter 10: Security, Safety and Guardrails",
+      "section": "Input Validation and Sanitization",
+      "subsection": null,
+      "lang": "python",
+      "lines": 7
+    },
+    {
+      "n": 149,
+      "file": "chapter-10-security-safety-and-guardrails/sn149-prompt-injection-defenses.py",
+      "chapter": "Chapter 10: Security, Safety and Guardrails",
+      "section": "Prompt Injection Defenses",
+      "subsection": null,
+      "lang": "python",
+      "lines": 17
+    },
+    {
+      "n": 150,
+      "file": "chapter-10-security-safety-and-guardrails/sn150-prompt-injection-defenses.py",
+      "chapter": "Chapter 10: Security, Safety and Guardrails",
+      "section": "Prompt Injection Defenses",
+      "subsection": null,
+      "lang": "python",
+      "lines": 9
+    },
+    {
+      "n": 151,
+      "file": "chapter-10-security-safety-and-guardrails/sn151-prompt-injection-defenses.py",
+      "chapter": "Chapter 10: Security, Safety and Guardrails",
+      "section": "Prompt Injection Defenses",
+      "subsection": null,
+      "lang": "python",
+      "lines": 9
+    },
+    {
+      "n": 152,
+      "file": "chapter-10-security-safety-and-guardrails/sn152-output-filtering-and-content-safety.py",
+      "chapter": "Chapter 10: Security, Safety and Guardrails",
+      "section": "Output Filtering and Content Safety",
+      "subsection": null,
+      "lang": "python",
+      "lines": 9
+    },
+    {
+      "n": 153,
+      "file": "chapter-10-security-safety-and-guardrails/sn153-output-filtering-and-content-safety.py",
+      "chapter": "Chapter 10: Security, Safety and Guardrails",
+      "section": "Output Filtering and Content Safety",
+      "subsection": null,
+      "lang": "python",
+      "lines": 24
+    },
+    {
+      "n": 154,
+      "file": "chapter-10-security-safety-and-guardrails/sn154-output-filtering-and-content-safety.py",
+      "chapter": "Chapter 10: Security, Safety and Guardrails",
+      "section": "Output Filtering and Content Safety",
+      "subsection": null,
+      "lang": "python",
+      "lines": 8
+    },
+    {
+      "n": 155,
+      "file": "chapter-10-security-safety-and-guardrails/sn155-access-control-and-authentication.py",
+      "chapter": "Chapter 10: Security, Safety and Guardrails",
+      "section": "Access Control and Authentication",
+      "subsection": null,
+      "lang": "python",
+      "lines": 24
+    },
+    {
+      "n": 156,
+      "file": "chapter-10-security-safety-and-guardrails/sn156-access-control-and-authentication.py",
+      "chapter": "Chapter 10: Security, Safety and Guardrails",
+      "section": "Access Control and Authentication",
+      "subsection": null,
+      "lang": "python",
+      "lines": 25
+    },
+    {
+      "n": 157,
+      "file": "chapter-10-security-safety-and-guardrails/sn157-compliance-and-audit-trails.py",
+      "chapter": "Chapter 10: Security, Safety and Guardrails",
+      "section": "Compliance and Audit Trails",
+      "subsection": null,
+      "lang": "python",
+      "lines": 17
+    },
+    {
+      "n": 158,
+      "file": "chapter-10-security-safety-and-guardrails/sn158-compliance-and-audit-trails.py",
+      "chapter": "Chapter 10: Security, Safety and Guardrails",
+      "section": "Compliance and Audit Trails",
+      "subsection": null,
+      "lang": "python",
+      "lines": 23
+    },
+    {
+      "n": 159,
+      "file": "chapter-10-security-safety-and-guardrails/sn159-compliance-and-audit-trails.py",
+      "chapter": "Chapter 10: Security, Safety and Guardrails",
+      "section": "Compliance and Audit Trails",
+      "subsection": null,
+      "lang": "python",
+      "lines": 26
+    },
+    {
+      "n": 160,
+      "file": "chapter-10-security-safety-and-guardrails/sn160-guardrail-packages.py",
+      "chapter": "Chapter 10: Security, Safety and Guardrails",
+      "section": "Guardrail Packages",
+      "subsection": null,
+      "lang": "python",
+      "lines": 19
+    },
+    {
+      "n": 161,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn161-production-deployment-architectures.py",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "Production Deployment Architectures",
+      "subsection": null,
+      "lang": "python",
+      "lines": 37
+    },
+    {
+      "n": 162,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn162-production-deployment-architectures.dockerfile",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "Production Deployment Architectures",
+      "subsection": null,
+      "lang": "dockerfile",
+      "lines": 6
+    },
+    {
+      "n": 163,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn163-production-deployment-architectures.py",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "Production Deployment Architectures",
+      "subsection": null,
+      "lang": "python",
+      "lines": 20
+    },
+    {
+      "n": 164,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn164-monitoring-dashboards-and-metrics.py",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "Monitoring Dashboards and Metrics",
+      "subsection": null,
+      "lang": "python",
+      "lines": 3
+    },
+    {
+      "n": 165,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn165-monitoring-dashboards-and-metrics.py",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "Monitoring Dashboards and Metrics",
+      "subsection": null,
+      "lang": "python",
+      "lines": 13
+    },
+    {
+      "n": 166,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn166-monitoring-dashboards-and-metrics.py",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "Monitoring Dashboards and Metrics",
+      "subsection": null,
+      "lang": "python",
+      "lines": 8
+    },
+    {
+      "n": 167,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn167-alerting-and-incident-response.py",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "Alerting and Incident Response",
+      "subsection": null,
+      "lang": "python",
+      "lines": 24
+    },
+    {
+      "n": 168,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn168-alerting-and-incident-response.py",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "Alerting and Incident Response",
+      "subsection": null,
+      "lang": "python",
+      "lines": 19
+    },
+    {
+      "n": 169,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn169-alerting-and-incident-response.py",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "Alerting and Incident Response",
+      "subsection": null,
+      "lang": "python",
+      "lines": 16
+    },
+    {
+      "n": 170,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn170-cicd-pipelines-for-ai-applications.yaml",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "CI/CD Pipelines for AI Applications",
+      "subsection": null,
+      "lang": "yaml",
+      "lines": 20
+    },
+    {
+      "n": 171,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn171-cicd-pipelines-for-ai-applications.py",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "CI/CD Pipelines for AI Applications",
+      "subsection": null,
+      "lang": "python",
+      "lines": 23
+    },
+    {
+      "n": 172,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn172-cicd-pipelines-for-ai-applications.py",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "CI/CD Pipelines for AI Applications",
+      "subsection": null,
+      "lang": "python",
+      "lines": 35
+    },
+    {
+      "n": 173,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn173-cicd-pipelines-for-ai-applications.py",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "CI/CD Pipelines for AI Applications",
+      "subsection": null,
+      "lang": "python",
+      "lines": 12
+    },
+    {
+      "n": 174,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn174-ab-testing-and-canary-deployments.py",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "A/B Testing and Canary Deployments",
+      "subsection": null,
+      "lang": "python",
+      "lines": 14
+    },
+    {
+      "n": 175,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn175-web-chat-ui-and-interactive-applications.py",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "Web Chat UI and Interactive Applications",
+      "subsection": null,
+      "lang": "python",
+      "lines": 6
+    },
+    {
+      "n": 176,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn176-web-chat-ui-and-interactive-applications.py",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "Web Chat UI and Interactive Applications",
+      "subsection": null,
+      "lang": "python",
+      "lines": 19
+    },
+    {
+      "n": 177,
+      "file": "chapter-11-deployment-monitoring-and-production-patterns/sn177-web-chat-ui-and-interactive-applications.sh",
+      "chapter": "Chapter 11: Deployment, Monitoring and Production Patterns",
+      "section": "Web Chat UI and Interactive Applications",
+      "subsection": null,
+      "lang": "bash",
+      "lines": 1
+    },
+    {
+      "n": 178,
+      "file": "chapter-12-real-world-case-studies-and-future-directions/sn178-case-study-customer-support-automation.py",
+      "chapter": "Chapter 12: Real-World Case Studies and Future Directions",
+      "section": "Case Study: Customer Support Automation",
+      "subsection": null,
+      "lang": "python",
+      "lines": 41
+    },
+    {
+      "n": 179,
+      "file": "chapter-12-real-world-case-studies-and-future-directions/sn179-case-study-data-analysis-and-reporting-agent.py",
+      "chapter": "Chapter 12: Real-World Case Studies and Future Directions",
+      "section": "Case Study: Data Analysis and Reporting Agent",
+      "subsection": null,
+      "lang": "python",
+      "lines": 37
+    },
+    {
+      "n": 180,
+      "file": "chapter-12-real-world-case-studies-and-future-directions/sn180-case-study-multi-agent-research-system.py",
+      "chapter": "Chapter 12: Real-World Case Studies and Future Directions",
+      "section": "Case Study: Multi-Agent Research System",
+      "subsection": null,
+      "lang": "python",
+      "lines": 39
+    },
+    {
+      "n": 181,
+      "file": "chapter-12-real-world-case-studies-and-future-directions/sn181-emerging-patterns-and-best-practices.py",
+      "chapter": "Chapter 12: Real-World Case Studies and Future Directions",
+      "section": "Emerging Patterns and Best Practices",
+      "subsection": null,
+      "lang": "python",
+      "lines": 44
+    },
+    {
+      "n": 182,
+      "file": "chapter-12-real-world-case-studies-and-future-directions/sn182-emerging-patterns-and-best-practices.py",
+      "chapter": "Chapter 12: Real-World Case Studies and Future Directions",
+      "section": "Emerging Patterns and Best Practices",
+      "subsection": null,
+      "lang": "python",
+      "lines": 18
+    },
+    {
+      "n": 183,
+      "file": "chapter-12-real-world-case-studies-and-future-directions/sn183-emerging-patterns-and-best-practices.py",
+      "chapter": "Chapter 12: Real-World Case Studies and Future Directions",
+      "section": "Emerging Patterns and Best Practices",
+      "subsection": null,
+      "lang": "python",
+      "lines": 17
+    },
+    {
+      "n": 184,
+      "file": "chapter-12-real-world-case-studies-and-future-directions/sn184-emerging-patterns-and-best-practices.py",
+      "chapter": "Chapter 12: Real-World Case Studies and Future Directions",
+      "section": "Emerging Patterns and Best Practices",
+      "subsection": null,
+      "lang": "python",
+      "lines": 14
+    },
+    {
+      "n": 185,
+      "file": "chapter-13-rag-and-knowledge-integration/sn185-the-rag-pipeline-four-stages.mmd",
+      "chapter": "Chapter 13: RAG and Knowledge Integration",
+      "section": "The RAG Pipeline: Four Stages",
+      "subsection": null,
+      "lang": "mermaid",
+      "lines": 9
+    },
+    {
+      "n": 186,
+      "file": "chapter-13-rag-and-knowledge-integration/sn186-installation.sh",
+      "chapter": "Chapter 13: RAG and Knowledge Integration",
+      "section": "Installation",
+      "subsection": null,
+      "lang": "bash",
+      "lines": 2
+    },
+    {
+      "n": 187,
+      "file": "chapter-13-rag-and-knowledge-integration/sn187-basic-usage.py",
+      "chapter": "Chapter 13: RAG and Knowledge Integration",
+      "section": "Basic Usage",
+      "subsection": null,
+      "lang": "python",
+      "lines": 13
+    },
+    {
+      "n": 188,
+      "file": "chapter-13-rag-and-knowledge-integration/sn188-embedding-for-queries.py",
+      "chapter": "Chapter 13: RAG and Knowledge Integration",
+      "section": "Embedding for Queries",
+      "subsection": null,
+      "lang": "python",
+      "lines": 11
+    },
+    {
+      "n": 189,
+      "file": "chapter-13-rag-and-knowledge-integration/sn189-fixed-size-chunking.sh",
+      "chapter": "Chapter 13: RAG and Knowledge Integration",
+      "section": "Fixed-Size Chunking",
+      "subsection": null,
+      "lang": "bash",
+      "lines": 1
+    },
+    {
+      "n": 190,
+      "file": "chapter-13-rag-and-knowledge-integration/sn190-fixed-size-chunking.py",
+      "chapter": "Chapter 13: RAG and Knowledge Integration",
+      "section": "Fixed-Size Chunking",
+      "subsection": null,
+      "lang": "python",
+      "lines": 74
+    },
+    {
+      "n": 191,
+      "file": "chapter-13-rag-and-knowledge-integration/sn191-fixed-size-chunking.txt",
+      "chapter": "Chapter 13: RAG and Knowledge Integration",
+      "section": "Fixed-Size Chunking",
+      "subsection": null,
+      "lang": "text",
+      "lines": 6
+    },
+    {
+      "n": 192,
+      "file": "chapter-13-rag-and-knowledge-integration/sn192-semantic-chunking.py",
+      "chapter": "Chapter 13: RAG and Knowledge Integration",
+      "section": "Semantic Chunking",
+      "subsection": null,
+      "lang": "python",
+      "lines": 87
+    },
+    {
+      "n": 193,
+      "file": "chapter-13-rag-and-knowledge-integration/sn193-pgvector-example-with-pydanticai.py",
+      "chapter": "Chapter 13: RAG and Knowledge Integration",
+      "section": "pgvector Example with PydanticAI",
+      "subsection": null,
+      "lang": "python",
+      "lines": 30
+    },
+    {
+      "n": 194,
+      "file": "chapter-13-rag-and-knowledge-integration/sn194-pgvector-example-with-pydanticai.py",
+      "chapter": "Chapter 13: RAG and Knowledge Integration",
+      "section": "pgvector Example with PydanticAI",
+      "subsection": null,
+      "lang": "python",
+      "lines": 28
+    },
+    {
+      "n": 195,
+      "file": "chapter-13-rag-and-knowledge-integration/sn195-pgvector-example-with-pydanticai.py",
+      "chapter": "Chapter 13: RAG and Knowledge Integration",
+      "section": "pgvector Example with PydanticAI",
+      "subsection": null,
+      "lang": "python",
+      "lines": 31
+    },
+    {
+      "n": 196,
+      "file": "chapter-13-rag-and-knowledge-integration/sn196-building-a-rag-agent-with-pydanticai.py",
+      "chapter": "Chapter 13: RAG and Knowledge Integration",
+      "section": "Building a RAG Agent with PydanticAI",
+      "subsection": null,
+      "lang": "python",
+      "lines": 53
+    },
+    {
+      "n": 197,
+      "file": "chapter-13-rag-and-knowledge-integration/sn197-hybrid-search.py",
+      "chapter": "Chapter 13: RAG and Knowledge Integration",
+      "section": "Hybrid Search",
+      "subsection": null,
+      "lang": "python",
+      "lines": 26
+    },
+    {
+      "n": 198,
+      "file": "chapter-13-rag-and-knowledge-integration/sn198-re-ranking.py",
+      "chapter": "Chapter 13: RAG and Knowledge Integration",
+      "section": "Re-Ranking",
+      "subsection": null,
+      "lang": "python",
+      "lines": 19
+    },
+    {
+      "n": 199,
+      "file": "chapter-13-rag-and-knowledge-integration/sn199-agentic-rag.py",
+      "chapter": "Chapter 13: RAG and Knowledge Integration",
+      "section": "Agentic RAG",
+      "subsection": null,
+      "lang": "python",
+      "lines": 20
+    },
+    {
+      "n": 200,
+      "file": "chapter-13-rag-and-knowledge-integration/sn200-structured-output-for-citations.py",
+      "chapter": "Chapter 13: RAG and Knowledge Integration",
+      "section": "Structured Output for Citations",
+      "subsection": null,
+      "lang": "python",
+      "lines": 15
+    },
+    {
+      "n": 201,
+      "file": "chapter-14-multimodal-ai-agents/sn201-pydanticais-multimodal-input-types.py",
+      "chapter": "Chapter 14: Multimodal AI Agents",
+      "section": "PydanticAI's Multimodal Input Types",
+      "subsection": null,
+      "lang": "python",
+      "lines": 10
+    },
+    {
+      "n": 202,
+      "file": "chapter-14-multimodal-ai-agents/sn202-pydanticais-multimodal-input-types.py",
+      "chapter": "Chapter 14: Multimodal AI Agents",
+      "section": "PydanticAI's Multimodal Input Types",
+      "subsection": null,
+      "lang": "python",
+      "lines": 14
+    },
+    {
+      "n": 203,
+      "file": "chapter-14-multimodal-ai-agents/sn203-image-input-vision-agents.py",
+      "chapter": "Chapter 14: Multimodal AI Agents",
+      "section": "Image Input: Vision Agents",
+      "subsection": null,
+      "lang": "python",
+      "lines": 35
+    },
+    {
+      "n": 204,
+      "file": "chapter-14-multimodal-ai-agents/sn204-document-processing.py",
+      "chapter": "Chapter 14: Multimodal AI Agents",
+      "section": "Document Processing",
+      "subsection": null,
+      "lang": "python",
+      "lines": 41
+    },
+    {
+      "n": 205,
+      "file": "chapter-14-multimodal-ai-agents/sn205-audio-input-voice-agents.py",
+      "chapter": "Chapter 14: Multimodal AI Agents",
+      "section": "Audio Input: Voice Agents",
+      "subsection": null,
+      "lang": "python",
+      "lines": 14
+    },
+    {
+      "n": 206,
+      "file": "chapter-14-multimodal-ai-agents/sn206-image-generation.py",
+      "chapter": "Chapter 14: Multimodal AI Agents",
+      "section": "Image Generation",
+      "subsection": null,
+      "lang": "python",
+      "lines": 15
+    },
+    {
+      "n": 207,
+      "file": "chapter-14-multimodal-ai-agents/sn207-image-generation.py",
+      "chapter": "Chapter 14: Multimodal AI Agents",
+      "section": "Image Generation",
+      "subsection": null,
+      "lang": "python",
+      "lines": 15
+    },
+    {
+      "n": 208,
+      "file": "chapter-14-multimodal-ai-agents/sn208-image-generation.py",
+      "chapter": "Chapter 14: Multimodal AI Agents",
+      "section": "Image Generation",
+      "subsection": null,
+      "lang": "python",
+      "lines": 5
+    },
+    {
+      "n": 209,
+      "file": "chapter-14-multimodal-ai-agents/sn209-image-generation.py",
+      "chapter": "Chapter 14: Multimodal AI Agents",
+      "section": "Image Generation",
+      "subsection": null,
+      "lang": "python",
+      "lines": 40
+    },
+    {
+      "n": 210,
+      "file": "chapter-14-multimodal-ai-agents/sn210-combining-modalities.py",
+      "chapter": "Chapter 14: Multimodal AI Agents",
+      "section": "Combining Modalities",
+      "subsection": null,
+      "lang": "python",
+      "lines": 40
+    },
+    {
+      "n": 211,
+      "file": "chapter-15-agent-evaluation-and-continuous-improvement/sn211-installation.sh",
+      "chapter": "Chapter 15: Agent Evaluation and Continuous Improvement",
+      "section": "Installation",
+      "subsection": null,
+      "lang": "bash",
+      "lines": 3
+    },
+    {
+      "n": 212,
+      "file": "chapter-15-agent-evaluation-and-continuous-improvement/sn212-building-a-test-dataset.py",
+      "chapter": "Chapter 15: Agent Evaluation and Continuous Improvement",
+      "section": "Building a Test Dataset",
+      "subsection": null,
+      "lang": "python",
+      "lines": 53
+    },
+    {
+      "n": 213,
+      "file": "chapter-15-agent-evaluation-and-continuous-improvement/sn213-evaluating-an-agent.py",
+      "chapter": "Chapter 15: Agent Evaluation and Continuous Improvement",
+      "section": "Evaluating an Agent",
+      "subsection": null,
+      "lang": "python",
+      "lines": 32
+    },
+    {
+      "n": 214,
+      "file": "chapter-15-agent-evaluation-and-continuous-improvement/sn214-exact-match.py",
+      "chapter": "Chapter 15: Agent Evaluation and Continuous Improvement",
+      "section": "Exact Match",
+      "subsection": null,
+      "lang": "python",
+      "lines": 12
+    },
+    {
+      "n": 215,
+      "file": "chapter-15-agent-evaluation-and-continuous-improvement/sn215-semantic-similarity.py",
+      "chapter": "Chapter 15: Agent Evaluation and Continuous Improvement",
+      "section": "Semantic Similarity",
+      "subsection": null,
+      "lang": "python",
+      "lines": 16
+    },
+    {
+      "n": 216,
+      "file": "chapter-15-agent-evaluation-and-continuous-improvement/sn216-llm-as-judge.py",
+      "chapter": "Chapter 15: Agent Evaluation and Continuous Improvement",
+      "section": "LLM-as-Judge",
+      "subsection": null,
+      "lang": "python",
+      "lines": 30
+    },
+    {
+      "n": 217,
+      "file": "chapter-15-agent-evaluation-and-continuous-improvement/sn217-custom-evaluators.py",
+      "chapter": "Chapter 15: Agent Evaluation and Continuous Improvement",
+      "section": "Custom Evaluators",
+      "subsection": null,
+      "lang": "python",
+      "lines": 22
+    },
+    {
+      "n": 218,
+      "file": "chapter-15-agent-evaluation-and-continuous-improvement/sn218-ab-testing-prompts-and-models.py",
+      "chapter": "Chapter 15: Agent Evaluation and Continuous Improvement",
+      "section": "A/B Testing Prompts and Models",
+      "subsection": null,
+      "lang": "python",
+      "lines": 50
+    },
+    {
+      "n": 219,
+      "file": "chapter-15-agent-evaluation-and-continuous-improvement/sn219-model-comparison.py",
+      "chapter": "Chapter 15: Agent Evaluation and Continuous Improvement",
+      "section": "Model Comparison",
+      "subsection": null,
+      "lang": "python",
+      "lines": 27
+    },
+    {
+      "n": 220,
+      "file": "chapter-15-agent-evaluation-and-continuous-improvement/sn220-structured-output-evaluation.py",
+      "chapter": "Chapter 15: Agent Evaluation and Continuous Improvement",
+      "section": "Structured Output Evaluation",
+      "subsection": null,
+      "lang": "python",
+      "lines": 60
+    },
+    {
+      "n": 221,
+      "file": "chapter-15-agent-evaluation-and-continuous-improvement/sn221-regression-testing.py",
+      "chapter": "Chapter 15: Agent Evaluation and Continuous Improvement",
+      "section": "Regression Testing",
+      "subsection": null,
+      "lang": "python",
+      "lines": 43
+    },
+    {
+      "n": 222,
+      "file": "chapter-15-agent-evaluation-and-continuous-improvement/sn222-continuous-evaluation-in-production.py",
+      "chapter": "Chapter 15: Agent Evaluation and Continuous Improvement",
+      "section": "Continuous Evaluation in Production",
+      "subsection": null,
+      "lang": "python",
+      "lines": 45
+    },
+    {
+      "n": 223,
+      "file": "chapter-15-agent-evaluation-and-continuous-improvement/sn223-logfire-integration-for-evaluation-reports.py",
+      "chapter": "Chapter 15: Agent Evaluation and Continuous Improvement",
+      "section": "Logfire Integration for Evaluation Reports",
+      "subsection": null,
+      "lang": "python",
+      "lines": 14
+    },
+    {
+      "n": 224,
+      "file": "chapter-16-real-time-voice-conversations-with-pydanticai/sn224-installation-and-quick-start.sh",
+      "chapter": "Chapter 16: Real-Time Voice Conversations with PydanticAI",
+      "section": "Installation and Quick Start",
+      "subsection": null,
+      "lang": "bash",
+      "lines": 15
+    },
+    {
+      "n": 225,
+      "file": "chapter-16-real-time-voice-conversations-with-pydanticai/sn225-installation-and-quick-start.py",
+      "chapter": "Chapter 16: Real-Time Voice Conversations with PydanticAI",
+      "section": "Installation and Quick Start",
+      "subsection": null,
+      "lang": "python",
+      "lines": 37
+    },
+    {
+      "n": 226,
+      "file": "chapter-16-real-time-voice-conversations-with-pydanticai/sn226-step-by-step-walkthrough-building-a-production-voice-agent.py",
+      "chapter": "Chapter 16: Real-Time Voice Conversations with PydanticAI",
+      "section": "Step-by-Step Walkthrough: Building a Production Voice Agent",
+      "subsection": null,
+      "lang": "python",
+      "lines": 20
+    },
+    {
+      "n": 227,
+      "file": "chapter-16-real-time-voice-conversations-with-pydanticai/sn227-step-by-step-walkthrough-building-a-production-voice-agent.py",
+      "chapter": "Chapter 16: Real-Time Voice Conversations with PydanticAI",
+      "section": "Step-by-Step Walkthrough: Building a Production Voice Agent",
+      "subsection": null,
+      "lang": "python",
+      "lines": 34
+    },
+    {
+      "n": 228,
+      "file": "chapter-16-real-time-voice-conversations-with-pydanticai/sn228-step-by-step-walkthrough-building-a-production-voice-agent.py",
+      "chapter": "Chapter 16: Real-Time Voice Conversations with PydanticAI",
+      "section": "Step-by-Step Walkthrough: Building a Production Voice Agent",
+      "subsection": null,
+      "lang": "python",
+      "lines": 20
+    },
+    {
+      "n": 229,
+      "file": "chapter-16-real-time-voice-conversations-with-pydanticai/sn229-step-by-step-walkthrough-building-a-production-voice-agent.py",
+      "chapter": "Chapter 16: Real-Time Voice Conversations with PydanticAI",
+      "section": "Step-by-Step Walkthrough: Building a Production Voice Agent",
+      "subsection": null,
+      "lang": "python",
+      "lines": 23
+    },
+    {
+      "n": 230,
+      "file": "chapter-16-real-time-voice-conversations-with-pydanticai/sn230-step-by-step-walkthrough-building-a-production-voice-agent.py",
+      "chapter": "Chapter 16: Real-Time Voice Conversations with PydanticAI",
+      "section": "Step-by-Step Walkthrough: Building a Production Voice Agent",
+      "subsection": null,
+      "lang": "python",
+      "lines": 15
+    },
+    {
+      "n": 231,
+      "file": "chapter-16-real-time-voice-conversations-with-pydanticai/sn231-step-by-step-walkthrough-building-a-production-voice-agent.py",
+      "chapter": "Chapter 16: Real-Time Voice Conversations with PydanticAI",
+      "section": "Step-by-Step Walkthrough: Building a Production Voice Agent",
+      "subsection": null,
+      "lang": "python",
+      "lines": 19
+    },
+    {
+      "n": 232,
+      "file": "chapter-16-real-time-voice-conversations-with-pydanticai/sn232-step-by-step-walkthrough-building-a-production-voice-agent.py",
+      "chapter": "Chapter 16: Real-Time Voice Conversations with PydanticAI",
+      "section": "Step-by-Step Walkthrough: Building a Production Voice Agent",
+      "subsection": null,
+      "lang": "python",
+      "lines": 11
+    },
+    {
+      "n": 233,
+      "file": "chapter-16-real-time-voice-conversations-with-pydanticai/sn233-real-time-deployment-patterns.sh",
+      "chapter": "Chapter 16: Real-Time Voice Conversations with PydanticAI",
+      "section": "Real-Time Deployment Patterns",
+      "subsection": null,
+      "lang": "bash",
+      "lines": 1
+    },
+    {
+      "n": 234,
+      "file": "chapter-16-real-time-voice-conversations-with-pydanticai/sn234-real-time-deployment-patterns.py",
+      "chapter": "Chapter 16: Real-Time Voice Conversations with PydanticAI",
+      "section": "Real-Time Deployment Patterns",
+      "subsection": null,
+      "lang": "python",
+      "lines": 23
+    },
+    {
+      "n": 235,
+      "file": "chapter-16-real-time-voice-conversations-with-pydanticai/sn235-real-time-deployment-patterns.sh",
+      "chapter": "Chapter 16: Real-Time Voice Conversations with PydanticAI",
+      "section": "Real-Time Deployment Patterns",
+      "subsection": null,
+      "lang": "bash",
+      "lines": 1
+    },
+    {
+      "n": 236,
+      "file": "chapter-16-real-time-voice-conversations-with-pydanticai/sn236-real-time-deployment-patterns.js",
+      "chapter": "Chapter 16: Real-Time Voice Conversations with PydanticAI",
+      "section": "Real-Time Deployment Patterns",
+      "subsection": null,
+      "lang": "javascript",
+      "lines": 9
+    },
+    {
+      "n": 237,
+      "file": "chapter-16-real-time-voice-conversations-with-pydanticai/sn237-real-time-deployment-patterns.py",
+      "chapter": "Chapter 16: Real-Time Voice Conversations with PydanticAI",
+      "section": "Real-Time Deployment Patterns",
+      "subsection": null,
+      "lang": "python",
+      "lines": 5
+    },
+    {
+      "n": 238,
+      "file": "chapter-17-agent-memory-and-long-term-state/sn238-short-term-memory-conversation-history.py",
+      "chapter": "Chapter 17: Agent Memory and Long-Term State",
+      "section": "Short-Term Memory: Conversation History",
+      "subsection": null,
+      "lang": "python",
+      "lines": 25
+    },
+    {
+      "n": 239,
+      "file": "chapter-17-agent-memory-and-long-term-state/sn239-short-term-memory-conversation-history.py",
+      "chapter": "Chapter 17: Agent Memory and Long-Term State",
+      "section": "Short-Term Memory: Conversation History",
+      "subsection": null,
+      "lang": "python",
+      "lines": 16
+    },
+    {
+      "n": 240,
+      "file": "chapter-17-agent-memory-and-long-term-state/sn240-step-by-step-walkthrough-sqlite-message-persistence.py",
+      "chapter": "Chapter 17: Agent Memory and Long-Term State",
+      "section": "Step-by-Step Walkthrough: SQLite Message Persistence",
+      "subsection": null,
+      "lang": "python",
+      "lines": 24
+    },
+    {
+      "n": 241,
+      "file": "chapter-17-agent-memory-and-long-term-state/sn241-step-by-step-walkthrough-sqlite-message-persistence.py",
+      "chapter": "Chapter 17: Agent Memory and Long-Term State",
+      "section": "Step-by-Step Walkthrough: SQLite Message Persistence",
+      "subsection": null,
+      "lang": "python",
+      "lines": 33
+    },
+    {
+      "n": 242,
+      "file": "chapter-17-agent-memory-and-long-term-state/sn242-step-by-step-walkthrough-sqlite-message-persistence.py",
+      "chapter": "Chapter 17: Agent Memory and Long-Term State",
+      "section": "Step-by-Step Walkthrough: SQLite Message Persistence",
+      "subsection": null,
+      "lang": "python",
+      "lines": 27
+    },
+    {
+      "n": 243,
+      "file": "chapter-17-agent-memory-and-long-term-state/sn243-using-steppersistence-for-less-boilerplate.py",
+      "chapter": "Chapter 17: Agent Memory and Long-Term State",
+      "section": "Using StepPersistence for Less Boilerplate",
+      "subsection": null,
+      "lang": "python",
+      "lines": 24
+    },
+    {
+      "n": 244,
+      "file": "chapter-17-agent-memory-and-long-term-state/sn244-step-by-step-walkthrough-semantic-memory-with-hindsight.py",
+      "chapter": "Chapter 17: Agent Memory and Long-Term State",
+      "section": "Step-by-Step Walkthrough: Semantic Memory with Hindsight",
+      "subsection": null,
+      "lang": "python",
+      "lines": 24
+    },
+    {
+      "n": 245,
+      "file": "chapter-17-agent-memory-and-long-term-state/sn245-step-by-step-walkthrough-semantic-memory-with-hindsight.py",
+      "chapter": "Chapter 17: Agent Memory and Long-Term State",
+      "section": "Step-by-Step Walkthrough: Semantic Memory with Hindsight",
+      "subsection": null,
+      "lang": "python",
+      "lines": 42
+    },
+    {
+      "n": 246,
+      "file": "chapter-17-agent-memory-and-long-term-state/sn246-step-by-step-walkthrough-semantic-memory-with-hindsight.py",
+      "chapter": "Chapter 17: Agent Memory and Long-Term State",
+      "section": "Step-by-Step Walkthrough: Semantic Memory with Hindsight",
+      "subsection": null,
+      "lang": "python",
+      "lines": 36
+    },
+    {
+      "n": 247,
+      "file": "chapter-17-agent-memory-and-long-term-state/sn247-conversation-summarization.py",
+      "chapter": "Chapter 17: Agent Memory and Long-Term State",
+      "section": "Conversation Summarization",
+      "subsection": null,
+      "lang": "python",
+      "lines": 32
+    },
+    {
+      "n": 248,
+      "file": "chapter-18-advanced-multi-agent-architecture-patterns/sn248-step-by-step-walkthrough-building-a-router.py",
+      "chapter": "Chapter 18: Advanced Multi-Agent Architecture Patterns",
+      "section": "Step-by-Step Walkthrough: Building a Router",
+      "subsection": null,
+      "lang": "python",
+      "lines": 12
+    },
+    {
+      "n": 249,
+      "file": "chapter-18-advanced-multi-agent-architecture-patterns/sn249-step-by-step-walkthrough-building-a-router.py",
+      "chapter": "Chapter 18: Advanced Multi-Agent Architecture Patterns",
+      "section": "Step-by-Step Walkthrough: Building a Router",
+      "subsection": null,
+      "lang": "python",
+      "lines": 13
+    },
+    {
+      "n": 250,
+      "file": "chapter-18-advanced-multi-agent-architecture-patterns/sn250-step-by-step-walkthrough-building-a-router.py",
+      "chapter": "Chapter 18: Advanced Multi-Agent Architecture Patterns",
+      "section": "Step-by-Step Walkthrough: Building a Router",
+      "subsection": null,
+      "lang": "python",
+      "lines": 30
+    },
+    {
+      "n": 251,
+      "file": "chapter-18-advanced-multi-agent-architecture-patterns/sn251-step-by-step-walkthrough-building-a-router.py",
+      "chapter": "Chapter 18: Advanced Multi-Agent Architecture Patterns",
+      "section": "Step-by-Step Walkthrough: Building a Router",
+      "subsection": null,
+      "lang": "python",
+      "lines": 23
+    },
+    {
+      "n": 252,
+      "file": "chapter-18-advanced-multi-agent-architecture-patterns/sn252-step-by-step-walkthrough-building-a-supervisor.py",
+      "chapter": "Chapter 18: Advanced Multi-Agent Architecture Patterns",
+      "section": "Step-by-Step Walkthrough: Building a Supervisor",
+      "subsection": null,
+      "lang": "python",
+      "lines": 54
+    },
+    {
+      "n": 253,
+      "file": "chapter-18-advanced-multi-agent-architecture-patterns/sn253-step-by-step-walkthrough-building-a-supervisor.py",
+      "chapter": "Chapter 18: Advanced Multi-Agent Architecture Patterns",
+      "section": "Step-by-Step Walkthrough: Building a Supervisor",
+      "subsection": null,
+      "lang": "python",
+      "lines": 16
+    },
+    {
+      "n": 254,
+      "file": "chapter-18-advanced-multi-agent-architecture-patterns/sn254-the-swarm-pattern.py",
+      "chapter": "Chapter 18: Advanced Multi-Agent Architecture Patterns",
+      "section": "The Swarm Pattern",
+      "subsection": null,
+      "lang": "python",
+      "lines": 39
+    },
+    {
+      "n": 255,
+      "file": "chapter-18-advanced-multi-agent-architecture-patterns/sn255-the-hierarchical-pattern.mmd",
+      "chapter": "Chapter 18: Advanced Multi-Agent Architecture Patterns",
+      "section": "The Hierarchical Pattern",
+      "subsection": null,
+      "lang": "mermaid",
+      "lines": 10
+    },
+    {
+      "n": 256,
+      "file": "chapter-18-advanced-multi-agent-architecture-patterns/sn256-the-hierarchical-pattern.py",
+      "chapter": "Chapter 18: Advanced Multi-Agent Architecture Patterns",
+      "section": "The Hierarchical Pattern",
+      "subsection": null,
+      "lang": "python",
+      "lines": 58
+    }
+  ]
+}

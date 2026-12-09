@@ -1,0 +1,23 @@
+# Chapter 11: Deployment, Monitoring and Production Patterns
+# Section: CI/CD Pipelines for AI Applications
+# Language: yaml  |  source.md line 4175
+# .github/workflows/test.yml
+name: Test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pytest "pydantic-ai-slim[openai]"
+      - name: Disable accidental model requests
+        run: |
+          cat > conftest.py <<'EOF'
+          import pydantic_ai.models
+
+          pydantic_ai.models.ALLOW_MODEL_REQUESTS = False
+          EOF
+      - run: pytest tests/

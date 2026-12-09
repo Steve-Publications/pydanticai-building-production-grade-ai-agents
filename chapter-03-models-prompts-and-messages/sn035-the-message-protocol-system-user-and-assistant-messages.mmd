@@ -1,0 +1,24 @@
+# Chapter 3: Models, Prompts and Messages
+# Section: The Message Protocol: System, User and Assistant Messages
+# Language: mermaid  |  source.md line 786
+sequenceDiagram
+    autonumber
+    participant U as User code
+    participant A as Agent
+    participant M as Model (provider API)
+    participant T as Tool functions
+
+    U->>A: run('Book a table for four')
+    Note over A: Build ModelRequest<br/>SystemPromptPart + UserPromptPart
+    A->>M: messages + tool JSON schemas
+    M-->>A: ModelResponse(TextPart / ToolCallPart)
+    alt model requests a tool
+        A->>T: validate args against signature, execute
+        T-->>A: ToolReturnPart (validated result)
+        A->>M: append tool return, request next step
+        M-->>A: ModelResponse(TextPart)
+    else model answers directly
+        Note over A: ModelResponse(TextPart)
+    end
+    Note over A: Validate output against output_type<br/>(retry on failure)
+    A-->>U: AgentRunResult(output, usage, new_messages)

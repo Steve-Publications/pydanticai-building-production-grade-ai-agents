@@ -1,0 +1,9 @@
+# Chapter 13: RAG and Knowledge Integration
+# Section: Fixed-Size Chunking
+# Language: text  |  source.md line 4894
+Created 2 chunks:
+Chunk 1: 99 tokens
+  Preview: Retrieval-Augmented Generation (RAG) is an architecture that...
+Chunk 2: 76 tokens
+  Preview: a vector representation,
+    indexing vectors in a searchabl...

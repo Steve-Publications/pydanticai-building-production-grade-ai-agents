@@ -1,0 +1,12 @@
+# Chapter 13: RAG and Knowledge Integration
+# Section: The RAG Pipeline: Four Stages
+# Language: mermaid  |  source.md line 4718
+flowchart LR
+    D["Documents"] --> C["Chunking<br/>200-1000 tokens"]
+    C --> E["Embedding<br/>Embedder"]
+    E --> I["Index<br/>pgvector / Qdrant / ..."]
+    Q["User query"] --> QE["Query embedding"]
+    QE --> R["Retrieval<br/>top-k similarity"]
+    I --> R
+    R --> G["Agent context<br/>tool return with sources"]
+    G --> A["Grounded answer<br/>+ citations"]

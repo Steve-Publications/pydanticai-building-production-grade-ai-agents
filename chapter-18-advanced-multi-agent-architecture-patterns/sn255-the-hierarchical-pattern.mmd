@@ -1,0 +1,13 @@
+# Chapter 18: Advanced Multi-Agent Architecture Patterns
+# Section: The Hierarchical Pattern
+# Language: mermaid  |  source.md line 7352
+flowchart TB
+    T["Top Supervisor<br/>(strategy)"]
+    T --> RS["Research Supervisor"]
+    T --> WS["Writing Supervisor"]
+    RS --> S1["Searcher"]
+    RS --> S2["Analyzer"]
+    RS --> S3["Summarizer"]
+    WS --> W1["Writer"]
+    WS --> W2["Editor"]
+    WS --> W3["Fact-Checker"]

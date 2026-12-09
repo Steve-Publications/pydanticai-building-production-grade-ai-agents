@@ -1,0 +1,11 @@
+# Chapter 7: Workflows and Multi-Agent Systems
+# Section: Step-by-Step Walkthrough: Durable Agent with DBOS
+# Language: yaml  |  source.md line 2682
+# db_config.yaml
+database:
+  credentials:
+    host: localhost
+    user: postgres
+    password: postgres
+    port: 5432
+    db_name: pydantic_ai_db
