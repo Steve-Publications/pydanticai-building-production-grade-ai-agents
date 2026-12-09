@@ -1,5 +1,42 @@
-# Extracted snippets — 256 blocks
+# PydanticAI: Building Production-Grade AI Agents — Code Snippets
 
+This repository contains all the code snippets extracted from the book **PydanticAI: Building Production-Grade AI Agents**, a comprehensive guide to [PydanticAI](https://ai.pydantic.dev/), the Python agent framework that brings the rigor and developer experience of Pydantic to building LLM-powered applications and AI agents.
+
+The 256 snippets are organized by chapter and mirror the structure of the book, covering everything from the core abstractions of PydanticAI (models, messages, and agents) to structured outputs, tool calling, dependency injection, multi-agent systems, testing, observability, security guardrails, deployment, RAG, multimodal agents, voice conversations, agent memory, and advanced architecture patterns.
+
+## How the snippets are organized
+
+- Each chapter has its own directory (e.g. `chapter-05-tool-calling-and-agent-capabilities/`).
+- Snippet files are named `snNNN-<section-slug>.<ext>`, where `NNN` is the sequential snippet number in the book and the extension reflects the language (`py`, `sh`, `yaml`, `mmd` for Mermaid diagrams, `dockerfile`, `json`, etc.).
+- The full listing below links every file to its chapter and section title.
+
+## Contents
+
+| Chapter | Topic |
+| --- | --- |
+| [Chapter 2](#chapter-2-foundations-of-pydanticai) | Foundations of PydanticAI |
+| [Chapter 3](#chapter-3-models-prompts-and-messages) | Models, Prompts and Messages |
+| [Chapter 4](#chapter-4-structured-outputs-and-type-safety) | Structured Outputs and Type Safety |
+| [Chapter 5](#chapter-5-tool-calling-and-agent-capabilities) | Tool Calling and Agent Capabilities |
+| [Chapter 6](#chapter-6-agents-dependencies-and-dependency-injection) | Agents, Dependencies and Dependency Injection |
+| [Chapter 7](#chapter-7-workflows-and-multi-agent-systems) | Workflows and Multi-Agent Systems |
+| [Chapter 8](#chapter-8-testing-debugging-and-observability) | Testing, Debugging and Observability |
+| [Chapter 9](#chapter-9-performance-optimization-and-scaling) | Performance Optimization and Scaling |
+| [Chapter 10](#chapter-10-security-safety-and-guardrails) | Security, Safety and Guardrails |
+| [Chapter 11](#chapter-11-deployment-monitoring-and-production-patterns) | Deployment, Monitoring and Production Patterns |
+| [Chapter 12](#chapter-12-real-world-case-studies-and-future-directions) | Real-World Case Studies and Future Directions |
+| [Chapter 13](#chapter-13-rag-and-knowledge-integration) | RAG and Knowledge Integration |
+| [Chapter 14](#chapter-14-multimodal-ai-agents) | Multimodal AI Agents |
+| [Chapter 15](#chapter-15-agent-evaluation-and-continuous-improvement) | Agent Evaluation and Continuous Improvement |
+| [Chapter 16](#chapter-16-real-time-voice-conversations-with-pydanticai) | Real-Time Voice Conversations with PydanticAI |
+| [Chapter 17](#chapter-17-agent-memory-and-long-term-state) | Agent Memory and Long-Term State |
+| [Chapter 18](#chapter-18-advanced-multi-agent-architecture-patterns) | Advanced Multi-Agent Architecture Patterns |
+
+> Note: the book's Chapter 1 is introductory material without code; snippets begin in Chapter 2. A machine-readable index of all snippets is available in [`index.json`](index.json).
+
+---
+
+# Extracted snippets — 256 blocks
 
 ## Chapter 2: Foundations of PydanticAI
 
